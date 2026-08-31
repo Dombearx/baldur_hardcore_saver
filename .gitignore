@@ -1,0 +1,7 @@
+node_modules/
+dist/
+e2e/.tmp/
+test-results/
+playwright-report/
+*.log
+*.tsbuildinfo
